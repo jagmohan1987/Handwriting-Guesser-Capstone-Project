@@ -35,3 +35,19 @@ Open `Handwriting_Guesser_Capstone_Project.ipynb` in Google Colab and choose **R
 ## Tools
 
 Python, TensorFlow/Keras, scikit-learn, NumPy, SciPy, Matplotlib, Pillowet.
+Python, TensorFlow/Keras, scikit-learn, NumPy, SciPy, Matplotlib, Pillow
+
+## Files
+
+- `Handwriting_Guesser_Capstone_Project.ipynb`: all the code, charts, and results
+- `guess_digit.py`: guesses the digit in a picture
+- `handwriting_guesser.keras`: the trained model that the program uses
+
+## Guess your own digit
+
+Download `guess_digit.py` and `handwriting_guesser.keras` into the same folder, then run:
+
+```bash
+pip install tensorflow numpy scipy pillow
+python guess_digit.py my_photo.jpg
+```
